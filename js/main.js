@@ -1008,17 +1008,80 @@ function initSoftwareDetails() {
       subjects: "Signals & Systems, Analog & Digital Communications, DSP",
       alternatives: "MATLAB FFT, Falstad Fourier",
       quickStart: "Draw any custom waveform on the canvas or add harmonics to watch rotating phasors reconstruct the signal.",
-      docUrl: "https://digital.eee.upd.edu.ph/",
+      docUrl: "https://digital.eee.upd.edu.ph/fourier_simulator.html",
       initials: "FT"
     },
-    "AE6TY DSP Explorer": {
-      license: "Free Tool",
-      os: "Windows / Java",
-      subjects: "Digital Signal Processing, RF & Software Defined Radio",
+    "DSP Explorer": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Digital Signal Processing, Communications, Control & Image Processing",
       alternatives: "GNU Radio, MATLAB DSP Toolbox",
-      quickStart: "Launch the DSP Explorer jar, pick an I/Q modulation or filter block, and inspect time/frequency spectra.",
-      docUrl: "https://www.ae6ty.com/",
+      quickStart: "Open DSP Explorer in your browser, select a module (Signals, Modulation, Filters, or Image Processing), and adjust sliders live.",
+      docUrl: "https://dspexplorer.netlify.app/",
       initials: "DE"
+    },
+    "Circles, Sines and Signals": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Signals & Systems, Sampling Theorem, Fourier Transform, DSP",
+      alternatives: "Fourier Transform Explorer, MATLAB",
+      quickStart: "Scroll through the interactive chapter cards and drag frequency/sampling sliders to see phasors and aliasing in real time.",
+      docUrl: "https://jackschaedler.github.io/circles-sines-signals/",
+      initials: "CS"
+    },
+    "Falstad DFT / FFT Viewer": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Signals & Systems, Digital Signal Processing (DSP)",
+      alternatives: "MATLAB FFT, DSP Explorer",
+      quickStart: "Draw any waveform with your mouse or select a preset wave (square, triangle, sawtooth) to inspect its harmonic amplitudes.",
+      docUrl: "https://www.falstad.com/fft/",
+      initials: "FF"
+    },
+    "EM Fields & Waves Interactive Lab": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Electromagnetic Fields & Waves (EMTL), Transmission Lines",
+      alternatives: "EMANIM, Falstad Ripple Tank",
+      quickStart: "Pick a module (Electrostatics, Waveguides, Transmission Lines), drag interactive handles, and watch equations update dynamically.",
+      docUrl: "https://www.emfieldsandwaves.com/lab/",
+      initials: "EM"
+    },
+    "EMANIM Wave Simulator": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Electromagnetic Waves, Polarization, Antennas & Wave Propagation",
+      alternatives: "PhET Radio Waves, EM Fields Interactive Lab",
+      quickStart: "Toggle linear, circular, or elliptical polarization and adjust medium attenuation to watch E and B vectors propagate in 3D.",
+      docUrl: "https://emanim.szialab.org/",
+      initials: "EA"
+    },
+    "PhET Radio Waves & EM Fields": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Antennas & Wave Propagation, Communication Systems, EMTL",
+      alternatives: "EMANIM, Falstad Ripple Tank",
+      quickStart: "Switch to 'Oscillate' mode on the transmitting antenna to watch the radiated electric field reach the receiving antenna.",
+      docUrl: "https://phet.colorado.edu/en/simulations/radio-waves",
+      initials: "RW"
+    },
+    "EDA Playground": {
+      license: "Free / Browser",
+      os: "Browser-Based",
+      subjects: "Verilog HDL, SystemVerilog, VHDL, VLSI Design & Verification",
+      alternatives: "HDLBits, Siemens ModelSim, Vivado",
+      quickStart: "Write your design & testbench, pick Icarus Verilog from the left sidebar, check 'Open EPWave after run', and click Run.",
+      docUrl: "https://www.edaplayground.com/",
+      initials: "EP"
+    },
+    "Nandgame": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Digital Logic Design (DLD), Computer Organization & Architecture",
+      alternatives: "Nand2Tetris, CircuitVerse",
+      quickStart: "Start with Relay/NAND levels, wire inputs to outputs to pass all test cases, and unlock ALU, RAM, and CPU levels.",
+      docUrl: "https://nandgame.com/",
+      initials: "NG"
     },
     "ROS 2 (Robot Operating System)": {
       license: "100% Free",
