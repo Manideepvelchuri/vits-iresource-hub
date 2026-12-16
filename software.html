@@ -96,13 +96,13 @@
       </div>
       <div class="hero-badge" style="margin-bottom: var(--space-4);">
         <span class="badge-dot"></span>
-        <span>💻 37+ Core Software Tools & CAD Suites</span>
+        <span>💻 55+ Core Software Tools & Interactive Simulators</span>
       </div>
       <h1 class="hero-title" style="font-size: clamp(var(--text-3xl), 4vw, var(--text-5xl)); margin-bottom: var(--space-4);">
         Software & <span class="gradient-text">Simulation Hub</span>
       </h1>
       <p class="hero-subtitle" style="font-size: var(--text-md); max-width: 650px; margin: 0 auto;">
-        Official download links, student license guides, and open-source alternatives for MATLAB, Vivado, Keil, LTspice, Proteus, and programming IDEs.
+        Official download links, browser-based 2D/3D simulators, student license guides, and open-source tools for MATLAB, Vivado, Tinkercad, HDLBits, Falstad, ROS 2, and KiCad.
       </p>
     </div>
   </header>
@@ -123,7 +123,8 @@
         <button class="filter-btn" data-filter="pcb">PCB Layout</button>
         <button class="filter-btn" data-filter="vlsi">VLSI & FPGA</button>
         <button class="filter-btn" data-filter="embedded">Embedded/Micro</button>
-        <button class="filter-btn" data-filter="math">Math & DSP</button>
+        <button class="filter-btn" data-filter="math">Math, DSP & EM</button>
+        <button class="filter-btn" data-filter="robotics">Robotics & 3D Sim</button>
         <button class="filter-btn" data-filter="programming">Coding & Dev</button>
         <button class="filter-btn" data-filter="other">Other Branches</button>
       </div>
@@ -215,6 +216,54 @@
               <span class="tag">Windows / Linux</span>
             </div>
             <a href="https://ngspice.sourceforge.io/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get ngspice</a>
+          </div>
+
+          <!-- Tinkercad Circuits -->
+          <div class="software-card reveal" data-category="circuits" data-searchable="Tinkercad Circuits Autodesk 3D breadboard Arduino simulator online electronics">
+            <div class="software-icon icon-circuit">🧱</div>
+            <h3 class="software-title">Tinkercad Circuits</h3>
+            <p class="software-desc">Interactive 3D breadboard, Arduino wiring, and electronic circuit simulator in the browser.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">Free / Browser</span>
+              <span class="tag">3D Breadboard</span>
+            </div>
+            <a href="https://www.tinkercad.com/circuits" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Launch Tinkercad</a>
+          </div>
+
+          <!-- PhET Circuit Construction Kit -->
+          <div class="software-card reveal" data-category="circuits" data-searchable="PhET Circuit Construction Kit DC AC Ohm law series parallel interactive simulation">
+            <div class="software-icon icon-circuit">🔋</div>
+            <h3 class="software-title">PhET Circuit Construction Kit</h3>
+            <p class="software-desc">Visual entry-level physics lab for Ohm's Law, KVL/KCL, and DC/AC circuit behavior.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / HTML5</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Open Lab</a>
+          </div>
+
+          <!-- EveryCircuit -->
+          <div class="software-card reveal" data-category="circuits" data-searchable="EveryCircuit animated circuit simulator mobile android ios web waveforms">
+            <div class="software-icon icon-circuit">🌊</div>
+            <h3 class="software-title">EveryCircuit</h3>
+            <p class="software-desc">Clean, animated real-time circuit simulator designed for visual waveform inspection on web & mobile.</p>
+            <div class="software-tags">
+              <span class="tag tag-student">Free Demo / Mobile</span>
+              <span class="tag">Web / Android / iOS</span>
+            </div>
+            <a href="https://everycircuit.com/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Try EveryCircuit</a>
+          </div>
+
+          <!-- CircuitVerse -->
+          <div class="software-card reveal" data-category="circuits" data-searchable="CircuitVerse digital logic gate simulator boolean algebra flip flops online browser">
+            <div class="software-icon icon-circuit">🔀</div>
+            <h3 class="software-title">CircuitVerse</h3>
+            <p class="software-desc">Browser-based digital logic simulator for combinational, sequential, and FSM circuits.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://circuitverse.org/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Launch CircuitVerse</a>
           </div>
         </div>
 
@@ -416,6 +465,30 @@
             </div>
             <a href="https://www.gnu.org/software/electric/electric.html" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get Electric</a>
           </div>
+
+          <!-- HDLBits -->
+          <div class="software-card reveal" data-category="vlsi" data-searchable="HDLBits Verilog HDL practice FSM digital logic online browser VLSI">
+            <div class="software-icon icon-fpga">🧩</div>
+            <h3 class="software-title">HDLBits (Verilog Practice)</h3>
+            <p class="software-desc">Interactive browser-based Verilog problem sets covering combinational logic, counters, and FSMs.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Online</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://hdlbits.01xz.net/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Practice Verilog</a>
+          </div>
+
+          <!-- Digital (Hneemann) -->
+          <div class="software-card reveal" data-category="vlsi" data-searchable="Digital Hneemann logic designer CPU simulator VHDL Verilog export open source">
+            <div class="software-icon icon-vlsi">🔲</div>
+            <h3 class="software-title">Digital Logic Simulator</h3>
+            <p class="software-desc">Fast, open-source digital logic designer and real-time CPU simulator with HDL export.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Windows / Mac / Linux</span>
+            </div>
+            <a href="https://github.com/hneemann/Digital" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get Digital</a>
+          </div>
         </div>
 
         <!-- Category 4: Embedded Systems & Microcontrollers -->
@@ -492,10 +565,22 @@
             </div>
             <a href="https://www.arduino.cc/en/software" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Download IDE</a>
           </div>
+
+          <!-- Renode -->
+          <div class="software-card reveal" data-category="embedded" data-searchable="Renode Antmicro virtual embedded systems ARM RISC-V Cortex-M firmware simulator">
+            <div class="software-icon icon-micro">🖥️</div>
+            <h3 class="software-title">Renode Virtual Embedded Lab</h3>
+            <p class="software-desc">Open-source simulation framework for running unmodified ARM & RISC-V firmware and multi-node IoT networks.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Windows / Mac / Linux</span>
+            </div>
+            <a href="https://renode.io/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get Renode</a>
+          </div>
         </div>
 
-        <!-- Category 5: Scientific Computing & DSP -->
-        <h2 class="software-section-title reveal" data-category="math">📊 Scientific Computing, DSP & Radio</h2>
+        <!-- Category 5: Scientific Computing, DSP & Electromagnetics -->
+        <h2 class="software-section-title reveal" data-category="math">📊 Scientific Computing, DSP & Electromagnetics</h2>
         <div class="cards-grid" data-category="math">
           <!-- MATLAB -->
           <div class="software-card reveal" data-category="math" data-searchable="MATLAB mathworks mathematical computing signals systems control DSP simulation">
@@ -567,6 +652,130 @@
               <span class="tag">Linux / Mac / Windows</span>
             </div>
             <a href="https://www.gnuradio.org/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get GNU Radio</a>
+          </div>
+
+          <!-- Falstad Math & Physics Applets -->
+          <div class="software-card reveal" data-category="math" data-searchable="Falstad Math Physics Applets Fourier waves electromagnetics fields vector calculus">
+            <div class="software-icon icon-dsp">🧲</div>
+            <h3 class="software-title">Falstad Math & Physics Applets</h3>
+            <p class="software-desc">Interactive 2D/3D simulations covering waves, Fourier series, vector fields, and electromagnetics.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Online</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://www.falstad.com/mathphysics.html" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Launch Applets</a>
+          </div>
+
+          <!-- Falstad Digital Filter Applet -->
+          <div class="software-card reveal" data-category="math" data-searchable="Falstad Digital Filter Applet poles zeros z-plane frequency response DSP IIR FIR">
+            <div class="software-icon icon-dsp">🎚️</div>
+            <h3 class="software-title">Falstad Digital Filter Applet</h3>
+            <p class="software-desc">Visually drag poles and zeros in the Z-plane to immediately see magnitude, phase, and impulse responses.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Online</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://www.falstad.com/dfilter/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Open Filter Lab</a>
+          </div>
+
+          <!-- Falstad Ripple Tank -->
+          <div class="software-card reveal" data-category="math" data-searchable="Falstad Ripple Tank 2D wave propagation electromagnetics reflection refraction interference diffraction">
+            <div class="software-icon icon-dsp">🌊</div>
+            <h3 class="software-title">Falstad Ripple Tank (Waves & EM)</h3>
+            <p class="software-desc">Real-time 2D wave tank simulating reflection, refraction, interference, and antenna diffraction patterns.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Online</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://www.falstad.com/ripple/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Open Wave Tank</a>
+          </div>
+
+          <!-- Fourier Transform Explorer -->
+          <div class="software-card reveal" data-category="math" data-searchable="Fourier Transform Explorer UP Diliman signals systems sinusoids harmonic synthesis">
+            <div class="software-icon icon-dsp">〰️</div>
+            <h3 class="software-title">Fourier Transform Explorer</h3>
+            <p class="software-desc">Interactive signal visualizer (UP Diliman) to draw custom waveforms and watch Fourier synthesis live.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Online</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://digital.eee.upd.edu.ph/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Explore Signals</a>
+          </div>
+
+          <!-- AE6TY DSP Explorer -->
+          <div class="software-card reveal" data-category="math" data-searchable="AE6TY DSP Explorer digital signal processing communications control modulation">
+            <div class="software-icon icon-dsp">📡</div>
+            <h3 class="software-title">AE6TY DSP Explorer</h3>
+            <p class="software-desc">Interactive desktop tool for digital signal processing, RF communications, and modulation analysis.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">Free Tool</span>
+              <span class="tag">Windows / Java</span>
+            </div>
+            <a href="https://www.ae6ty.com/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get DSP Explorer</a>
+          </div>
+        </div>
+
+        <!-- Category 5B: Robotics & 3D Simulation -->
+        <h2 class="software-section-title reveal" data-category="robotics">🦾 Robotics, 3D Physics & Control Simulators</h2>
+        <div class="cards-grid" data-category="robotics">
+          <!-- ROS 2 -->
+          <div class="software-card reveal" data-category="robotics" data-searchable="ROS 2 Robot Operating System robotics middleware nodes topics kinematics control">
+            <div class="software-icon icon-micro">🤖</div>
+            <h3 class="software-title">ROS 2 (Robot Operating System)</h3>
+            <p class="software-desc">Industry-standard robotics framework for sensor fusion, SLAM, kinematics, and autonomous control.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Linux / Windows</span>
+            </div>
+            <a href="https://docs.ros.org/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get ROS 2</a>
+          </div>
+
+          <!-- Gazebo Simulator -->
+          <div class="software-card reveal" data-category="robotics" data-searchable="Gazebo 3D robotics simulator physics sensors lidar camera ROS2">
+            <div class="software-icon icon-cad">🌐</div>
+            <h3 class="software-title">Gazebo 3D Simulator</h3>
+            <p class="software-desc">Open-source 3D robotics simulator with realistic physics, LiDAR, IMU, and camera sensor plugins.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Linux / macOS / Windows</span>
+            </div>
+            <a href="https://gazebosim.org/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get Gazebo</a>
+          </div>
+
+          <!-- Webots -->
+          <div class="software-card reveal" data-category="robotics" data-searchable="Webots Cyberbotics 3D mobile robot simulator C Python ROS">
+            <div class="software-icon icon-cad">🛞</div>
+            <h3 class="software-title">Webots Robot Simulator</h3>
+            <p class="software-desc">User-friendly 3D mobile robot and drone simulator supporting C, C++, Python, and MATLAB controllers.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Windows / Mac / Linux</span>
+            </div>
+            <a href="https://cyberbotics.com/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get Webots</a>
+          </div>
+
+          <!-- MuJoCo -->
+          <div class="software-card reveal" data-category="robotics" data-searchable="MuJoCo DeepMind physics engine robotics dynamics reinforcement learning">
+            <div class="software-icon icon-cad">⚙️</div>
+            <h3 class="software-title">MuJoCo Physics Engine</h3>
+            <p class="software-desc">High-precision multi-joint dynamics engine widely used in robotics research and reinforcement learning.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Windows / Mac / Linux</span>
+            </div>
+            <a href="https://mujoco.org/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get MuJoCo</a>
+          </div>
+
+          <!-- PyBullet -->
+          <div class="software-card reveal" data-category="robotics" data-searchable="PyBullet python 3D physics robotics simulation URDF kinematics">
+            <div class="software-icon icon-code">🐍</div>
+            <h3 class="software-title">PyBullet Robotics Sandbox</h3>
+            <p class="software-desc">Lightweight Python module for 3D physics simulation, robotic arm kinematics, and URDF testing.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Python (pip)</span>
+            </div>
+            <a href="https://pybullet.org/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get PyBullet</a>
           </div>
         </div>
 
@@ -747,6 +956,30 @@
               <span class="tag tag-student">Institutional License</span>
               <span class="tag">Windows Only</span>
             </div>
+          </div>
+
+          <!-- PLECS Web Demos -->
+          <div class="software-card reveal" data-category="other" data-searchable="PLECS Web Demos Plexim power electronics converters buck boost inverter rectifier EEE">
+            <div class="software-icon icon-circuit">🔌</div>
+            <h3 class="software-title">PLECS Web Demos</h3>
+            <p class="software-desc">Run live power electronics converter models (rectifiers, buck/boost, inverters) directly in your browser.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">Free Web Demos</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://www.plexim.com/products/plecs/web-based-simulation" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Open Web Demos</a>
+          </div>
+
+          <!-- pandapower -->
+          <div class="software-card reveal" data-category="other" data-searchable="pandapower Python power system modeling load flow analysis grid EEE">
+            <div class="software-icon icon-code">⚡</div>
+            <h3 class="software-title">pandapower</h3>
+            <p class="software-desc">Open-source Python tool for power system modeling, AC/DC load flow analysis, and grid optimization.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Open Source</span>
+              <span class="tag">Python (pip)</span>
+            </div>
+            <a href="https://www.pandapower.org/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get pandapower</a>
           </div>
         </div>
 

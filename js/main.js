@@ -911,6 +911,177 @@ function initSoftwareDetails() {
       docUrl: "https://etap.com/demo",
       logoImg: "https://etap.com/images/default-source/etap-logos/etap-logo-large.png",
       initials: "EP"
+    },
+    "Tinkercad Circuits": {
+      license: "Free / Browser",
+      os: "Browser-Based",
+      subjects: "Basic Electronics, Arduino & Microcontrollers, IoT Lab",
+      alternatives: "Wokwi Simulator, Proteus VSM",
+      quickStart: "Sign in with Autodesk, choose 'Circuits', drag a breadboard & Arduino Uno, wire LEDs/sensors, and click 'Start Simulation'.",
+      docUrl: "https://www.tinkercad.com/learn/circuits",
+      initials: "TC"
+    },
+    "PhET Circuit Construction Kit": {
+      license: "100% Free",
+      os: "Browser / HTML5",
+      subjects: "Network Analysis, Basic Electrical Engineering (BEE), KVL/KCL",
+      alternatives: "Falstad CircuitJS, EveryCircuit",
+      quickStart: "Drag batteries, resistors, and switches onto the canvas; attach the virtual ammeter/voltmeter to observe live electron flow.",
+      docUrl: "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc",
+      initials: "PH"
+    },
+    "EveryCircuit": {
+      license: "Free Demo / Paid",
+      os: "Web / Android / iOS",
+      subjects: "Analog Circuits, Op-Amps, Rectifiers, Network Theory",
+      alternatives: "Falstad CircuitJS, LTspice",
+      quickStart: "Place components, tap the eye icon on any wire to plot voltage/current waveforms in real time.",
+      docUrl: "https://everycircuit.com/app",
+      initials: "EC"
+    },
+    "CircuitVerse": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Digital Logic Design (DLD), Switching Theory, Computer Organization",
+      alternatives: "Logisim Evolution, Digital",
+      quickStart: "Click 'Launch Simulator', drag logic gates/flip-flops from the left panel, toggle input pins, and verify truth tables.",
+      docUrl: "https://docs.circuitverse.org/",
+      initials: "CV"
+    },
+    "HDLBits (Verilog Practice)": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Verilog HDL, Digital System Design, VLSI Design, FSMs",
+      alternatives: "EDA Playground, ModelSim",
+      quickStart: "Pick a problem from Verilog Language -> Basics, write your module code in the browser editor, and click 'Submit' for waveform verification.",
+      docUrl: "https://hdlbits.01xz.net/wiki/Main_Page",
+      initials: "HB"
+    },
+    "Digital Logic Simulator": {
+      license: "100% Free",
+      os: "Windows / Mac / Linux",
+      subjects: "Digital Logic Design, Computer Architecture, HDL Synthesis",
+      alternatives: "Logisim Evolution, CircuitVerse",
+      quickStart: "Download and run Digital.jar, build combinational or CPU circuits, and export directly to VHDL or Verilog.",
+      docUrl: "https://github.com/hneemann/Digital#readme",
+      initials: "DL"
+    },
+    "Renode Virtual Embedded Lab": {
+      license: "100% Free",
+      os: "Windows / Mac / Linux",
+      subjects: "Embedded Systems, RTOS, ARM Cortex-M / RISC-V Firmware",
+      alternatives: "QEMU, Proteus VSM",
+      quickStart: "Load a prebuilt .resc platform script (e.g. STM32F4), attach your compiled ELF binary, and run automated UART/sensor tests.",
+      docUrl: "https://renode.readthedocs.io/",
+      initials: "RN"
+    },
+    "Falstad Math & Physics Applets": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Signals & Systems, Electromagnetics, Vector Calculus, Waves",
+      alternatives: "MATLAB, GeoGebra",
+      quickStart: "Select an applet (Fourier Series, 2D Electrostatics, EM Wave Propagation) and drag sliders to see fields and waves react live.",
+      docUrl: "https://www.falstad.com/mathphysics.html",
+      initials: "FM"
+    },
+    "Falstad Digital Filter Applet": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Digital Signal Processing (DSP), IIR/FIR Filter Design",
+      alternatives: "MATLAB Filter Designer, SciPy",
+      quickStart: "Choose a filter preset (Butterworth/Chebyshev) or drag poles/zeros inside the unit circle to inspect magnitude & phase response.",
+      docUrl: "https://www.falstad.com/dfilter/",
+      initials: "DF"
+    },
+    "Falstad Ripple Tank (Waves & EM)": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Electromagnetic Waves & Transmission Lines (EMTL), Antennas",
+      alternatives: "COMSOL, Ansys HFSS",
+      quickStart: "Select 'Two Sources' or 'Single Slit' from the Setup dropdown to visualize interference, reflection, and antenna radiation lobes.",
+      docUrl: "https://www.falstad.com/ripple/",
+      initials: "RT"
+    },
+    "Fourier Transform Explorer": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Signals & Systems, Analog & Digital Communications, DSP",
+      alternatives: "MATLAB FFT, Falstad Fourier",
+      quickStart: "Draw any custom waveform on the canvas or add harmonics to watch rotating phasors reconstruct the signal.",
+      docUrl: "https://digital.eee.upd.edu.ph/",
+      initials: "FT"
+    },
+    "AE6TY DSP Explorer": {
+      license: "Free Tool",
+      os: "Windows / Java",
+      subjects: "Digital Signal Processing, RF & Software Defined Radio",
+      alternatives: "GNU Radio, MATLAB DSP Toolbox",
+      quickStart: "Launch the DSP Explorer jar, pick an I/Q modulation or filter block, and inspect time/frequency spectra.",
+      docUrl: "https://www.ae6ty.com/",
+      initials: "DE"
+    },
+    "ROS 2 (Robot Operating System)": {
+      license: "100% Free",
+      os: "Linux / Windows",
+      subjects: "Robotics, Autonomous Systems, Embedded Linux, Control Systems",
+      alternatives: "ROS 1, YARP",
+      quickStart: "Install ROS 2 Jazzy/Humble, run 'ros2 run turtlesim turtlesim_node', and publish velocity topics via CLI or Python.",
+      docUrl: "https://docs.ros.org/en/jazzy/",
+      initials: "R2"
+    },
+    "Gazebo 3D Simulator": {
+      license: "100% Free",
+      os: "Linux / macOS / Windows",
+      subjects: "Robotics Simulation, Autonomous Navigation, Sensor Fusion",
+      alternatives: "Webots, CoppeliaSim",
+      quickStart: "Launch 'gz sim', load a differential-drive robot world, and attach LiDAR/IMU plugins to stream data into ROS 2.",
+      docUrl: "https://gazebosim.org/docs",
+      initials: "GZ"
+    },
+    "Webots Robot Simulator": {
+      license: "100% Free",
+      os: "Windows / Mac / Linux",
+      subjects: "Robotics, Mobile Robots, Mechatronics, Embedded C/Python",
+      alternatives: "Gazebo, PyBullet",
+      quickStart: "Open a sample world (e.g. e-puck or TurtleBot), edit the Python/C controller in the built-in IDE, and press Play.",
+      docUrl: "https://cyberbotics.com/doc/guide/index",
+      initials: "WB"
+    },
+    "MuJoCo Physics Engine": {
+      license: "100% Free",
+      os: "Windows / Mac / Linux",
+      subjects: "Robot Dynamics, Control Theory, Reinforcement Learning",
+      alternatives: "PyBullet, Isaac Gym",
+      quickStart: "Install via 'pip install mujoco', load an MJCF XML robot model, and step physics with Python.",
+      docUrl: "https://mujoco.readthedocs.io/",
+      initials: "MJ"
+    },
+    "PyBullet Robotics Sandbox": {
+      license: "100% Free",
+      os: "Python (pip)",
+      subjects: "Robotics Kinematics, Control Systems, AI/ML",
+      alternatives: "MuJoCo, Gazebo",
+      quickStart: "Run 'pip install pybullet', call p.connect(p.GUI), and load a URDF robotic arm with p.loadURDF().",
+      docUrl: "https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA/",
+      initials: "PB"
+    },
+    "PLECS Web Demos": {
+      license: "Free Web Demos",
+      os: "Browser-Based",
+      subjects: "Power Electronics, Converters, Inverters, Electrical Machines (EEE)",
+      alternatives: "MATLAB Simulink Simscape, PSIM",
+      quickStart: "Open a buck, boost, or 3-phase inverter demo model in your browser and tweak switching frequency or load parameters live.",
+      docUrl: "https://www.plexim.com/products/plecs/documentation",
+      initials: "PL"
+    },
+    "pandapower": {
+      license: "100% Free",
+      os: "Python (pip)",
+      subjects: "Power Systems Analysis, Load Flow & Grid Studies (EEE)",
+      alternatives: "ETAP, MATPOWER",
+      quickStart: "Install via 'pip install pandapower', create buses/lines/loads in Python, and call pp.runpp(net) for power flow.",
+      docUrl: "https://pandapower.readthedocs.io/",
+      initials: "PP"
     }
   };
 
