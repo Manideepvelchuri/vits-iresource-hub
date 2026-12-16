@@ -15,6 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFilterTabs();
   initBranchTabs();
   initRoadmapTabs();
+  initR25SubjectTabs();
   initSoftwareDetails();
 });
 
@@ -279,6 +280,26 @@ function initRoadmapTabs() {
         } else {
           domain.style.display = 'none';
         }
+      });
+    });
+  });
+}
+
+/* ---- JNTUH R25 Subject-Wise Tools Tabs ---- */
+function initR25SubjectTabs() {
+  const btns = document.querySelectorAll('.r25-year-btn');
+  const cards = document.querySelectorAll('[data-r25-card-year]');
+  if (!btns.length || !cards.length) return;
+
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.getAttribute('data-r25-year');
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      cards.forEach(card => {
+        const match = target === 'all' || card.getAttribute('data-r25-card-year') === target;
+        card.style.display = match ? '' : 'none';
       });
     });
   });
@@ -974,6 +995,42 @@ function initSoftwareDetails() {
       quickStart: "Load a prebuilt .resc platform script (e.g. STM32F4), attach your compiled ELF binary, and run automated UART/sensor tests.",
       docUrl: "https://renode.readthedocs.io/",
       initials: "RN"
+    },
+    "EcrioniX 8051 Simulator": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Microprocessors & Microcontrollers (8051), Embedded Assembly",
+      alternatives: "Keil µVision, EdSim51",
+      quickStart: "Paste your 8051 assembly code, assemble, and step through instructions while watching ACC, PSW, timers, and virtual LEDs.",
+      docUrl: "https://ecrionix.org/",
+      initials: "80"
+    },
+    "Octave Online": {
+      license: "Free / Browser",
+      os: "Browser-Based",
+      subjects: "Signals & Systems, Control Systems, Numerical Methods, DSP",
+      alternatives: "MathWorks MATLAB, GNU Octave Desktop",
+      quickStart: "Open octave-online.net and type MATLAB-compatible commands (e.g. fft, bode, step, roots) directly in the web prompt.",
+      docUrl: "https://docs.octave.org/latest/",
+      initials: "OO"
+    },
+    "QuickSmith (Smith Chart)": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "EMTL, Transmission Lines, RF & Microwave Engineering",
+      alternatives: "SimSmith, Microwaves101 Smith Tool",
+      quickStart: "Set characteristic impedance (50 Ohm), enter load ZL, and drag series/shunt L/C/stub elements to match to the center.",
+      docUrl: "https://quicksmith.online/",
+      initials: "QS"
+    },
+    "AntennaSim (NEC-2 3D)": {
+      license: "100% Free",
+      os: "Browser-Based",
+      subjects: "Antennas & Wave Propagation, RF & Wireless Communications",
+      alternatives: "4nec2, Ansys HFSS",
+      quickStart: "Select a Half-Wave Dipole or Yagi-Uda preset, set frequency, and click Simulate to inspect 3D radiation lobes and SWR.",
+      docUrl: "https://antennasimulation.com/",
+      initials: "AS"
     },
     "Falstad Math & Physics Applets": {
       license: "100% Free",

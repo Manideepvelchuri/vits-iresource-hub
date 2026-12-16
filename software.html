@@ -107,6 +107,262 @@
     </div>
   </header>
 
+  <!-- JNTUH R25 ECE Subject-Wise Required Tools & Simulators -->
+  <section class="section" id="r25-subject-tools" style="padding-bottom: var(--space-8); border-bottom: 1px solid var(--border-color);">
+    <style>
+      .r25-year-tabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: var(--space-6); }
+      .r25-year-btn { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-secondary); font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.2s ease; }
+      .r25-year-btn:hover { border-color: var(--accent-light); color: var(--text-primary); }
+      .r25-year-btn.active { background: linear-gradient(135deg, var(--accent-primary, #7c3aed), #2563eb); color: #ffffff; border-color: transparent; box-shadow: 0 4px 14px rgba(124, 58, 237, 0.25); }
+      .r25-subject-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: var(--space-5); }
+      .r25-subject-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: var(--space-5); display: flex; flex-direction: column; gap: 10px; transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; }
+      .r25-subject-card:hover { transform: translateY(-3px); border-color: rgba(124, 58, 237, 0.45); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18); }
+      .r25-code-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 10px; border-radius: 999px; background: rgba(124, 58, 237, 0.14); color: var(--accent-light); width: fit-content; }
+      .r25-subject-title { font-size: 1.05rem; font-weight: 800; color: var(--text-primary); margin: 0; line-height: 1.35; }
+      .r25-subject-focus { font-size: 0.84rem; color: var(--text-secondary); margin: 0; line-height: 1.45; }
+      .r25-tool-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 6px; }
+      .r25-tool-chip { display: inline-flex; align-items: center; gap: 5px; padding: 5px 11px; border-radius: 8px; background: rgba(34, 211, 238, 0.08); border: 1px solid rgba(34, 211, 238, 0.28); color: var(--text-primary); font-size: 0.78rem; font-weight: 600; text-decoration: none; transition: all 0.2s ease; }
+      .r25-tool-chip:hover { background: rgba(34, 211, 238, 0.2); border-color: rgba(34, 211, 238, 0.65); transform: translateY(-1px); }
+    </style>
+
+    <div class="container">
+      <div class="section-header reveal" style="margin-bottom: var(--space-6);">
+        <span class="section-label">📡 JNTUH R25 ECE Syllabus-Mapped</span>
+        <h2 class="section-title">Subject-Wise Required Tools & Simulators</h2>
+        <p class="section-desc">Every core JNTUH R25 B.Tech ECE subject and lab mapped to the best free browser-based simulators, interactive labs, and CAD tools.</p>
+      </div>
+
+      <div class="r25-year-tabs reveal">
+        <button class="r25-year-btn active" data-r25-year="all">All 4 Years (18 Core Subjects)</button>
+        <button class="r25-year-btn" data-r25-year="y1">1st Year (I-I & I-II)</button>
+        <button class="r25-year-btn" data-r25-year="y2">2nd Year (II-I & II-II)</button>
+        <button class="r25-year-btn" data-r25-year="y3">3rd Year (III-I & III-II)</button>
+        <button class="r25-year-btn" data-r25-year="y4">4th Year (IV-I & IV-II)</button>
+      </div>
+
+      <div class="r25-subject-grid">
+        <!-- 1st Year -->
+        <div class="r25-subject-card reveal" data-r25-card-year="y1">
+          <span class="r25-code-badge">I-I & I-II · MA101BS / MA201BS</span>
+          <h3 class="r25-subject-title">Matrices, Calculus, ODE & Vector Calculus</h3>
+          <p class="r25-subject-focus">Plot 2D/3D surfaces, eigenvalues, gradients, curl/divergence, and differential equations visually.</p>
+          <div class="r25-tool-chips">
+            <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📈 Desmos</a>
+            <a href="https://www.geogebra.org/3d" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧊 GeoGebra 3D</a>
+            <a href="https://octave-online.net/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧮 Octave Online</a>
+            <a href="https://www.youtube.com/@3blue1brown" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📐 3Blue1Brown</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y1">
+          <span class="r25-code-badge">I-I & I-II · CS103ES / CS204ES</span>
+          <h3 class="r25-subject-title">C Programming & Data Structures</h3>
+          <p class="r25-subject-focus">Write, debug, and visualize pointers, linked lists, trees, stacks, and sorting algorithms.</p>
+          <div class="r25-tool-chips">
+            <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📝 VS Code</a>
+            <a href="https://www.onlinegdb.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">💻 OnlineGDB</a>
+            <a href="https://visualgo.net/en" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🔍 VisuAlgo</a>
+            <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🌿 Git</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y1">
+          <span class="r25-code-badge">I-I & I-II · EE104ES / EE205ES</span>
+          <h3 class="r25-subject-title">Basic Electrical Engg & Network Analysis</h3>
+          <p class="r25-subject-focus">Simulate KVL/KCL, Thevenin/Norton equivalents, RLC transients, and AC phasors live.</p>
+          <div class="r25-tool-chips">
+            <a href="https://www.falstad.com/circuit/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">⚡ Falstad CircuitJS</a>
+            <a href="https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🔋 PhET DC Lab</a>
+            <a href="https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📉 LTspice</a>
+            <a href="https://everycircuit.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🌊 EveryCircuit</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y1">
+          <span class="r25-code-badge">I-II · CS203ES / EC207ES</span>
+          <h3 class="r25-subject-title">Applied Python Programming Lab</h3>
+          <p class="r25-subject-focus">Run NumPy/Matplotlib scientific scripts and interactive notebooks with zero local setup.</p>
+          <div class="r25-tool-chips">
+            <a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📓 Google Colab</a>
+            <a href="https://jupyter.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🪐 JupyterLab</a>
+            <a href="https://www.python.org/downloads/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🐍 Python 3</a>
+            <a href="https://www.anaconda.com/download" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📦 Anaconda</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y1">
+          <span class="r25-code-badge">I-I · ME105ES</span>
+          <h3 class="r25-subject-title">Engineering Drawing & Computer Aided Drafting</h3>
+          <p class="r25-subject-focus">Practice orthographic projections, isometric views, and 2D/3D CAD drafting.</p>
+          <div class="r25-tool-chips">
+            <a href="https://www.onshape.com/en/education/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📐 Onshape (Free)</a>
+            <a href="https://www.autodesk.com/products/fusion-360/overview" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🌀 Fusion 360</a>
+            <a href="https://librecad.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📏 LibreCAD</a>
+          </div>
+        </div>
+
+        <!-- 2nd Year -->
+        <div class="r25-subject-card reveal" data-r25-card-year="y2">
+          <span class="r25-code-badge">II-I & II-II · EC303PC / EC405PC</span>
+          <h3 class="r25-subject-title">Electronic Devices, Analog & IC Applications</h3>
+          <p class="r25-subject-focus">Test diode rectifiers, BJT/MOSFET amplifiers, 555 timers, and Op-Amp frequency responses.</p>
+          <div class="r25-tool-chips">
+            <a href="https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📉 LTspice</a>
+            <a href="https://www.falstad.com/circuit/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">⚡ Falstad CircuitJS</a>
+            <a href="https://www.ni.com/multisim" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🔬 NI Multisim</a>
+            <a href="https://www.tinkercad.com/circuits" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧱 Tinkercad</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y2">
+          <span class="r25-code-badge">II-I · EC304PC</span>
+          <h3 class="r25-subject-title">Digital Logic Design (DLD)</h3>
+          <p class="r25-subject-focus">Build combinational gates, multiplexers, flip-flops, counters, and full CPUs interactively.</p>
+          <div class="r25-tool-chips">
+            <a href="https://circuitverse.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🔀 CircuitVerse</a>
+            <a href="https://github.com/logisim-evolution/logisim-evolution" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🔌 Logisim Evolution</a>
+            <a href="https://github.com/hneemann/Digital" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🔲 Digital Sim</a>
+            <a href="https://nandgame.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🎮 Nandgame</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y2">
+          <span class="r25-code-badge">II-I · EC302PC & EC307PC</span>
+          <h3 class="r25-subject-title">Signals, Systems & Modelling/Simulation Lab</h3>
+          <p class="r25-subject-focus">Visualize convolution, sampling, Fourier & Laplace transforms, and MATLAB lab scripts.</p>
+          <div class="r25-tool-chips">
+            <a href="https://octave-online.net/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧮 Octave Online</a>
+            <a href="https://www.mathworks.com/academia/tah-portal.html" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📉 MATLAB</a>
+            <a href="https://jackschaedler.github.io/circles-sines-signals/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">⭕ Circles & Sines</a>
+            <a href="https://digital.eee.upd.edu.ph/fourier_simulator.html" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">〰️ Fourier Explorer</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y2">
+          <span class="r25-code-badge">II-I · EC305PC</span>
+          <h3 class="r25-subject-title">Control Systems</h3>
+          <p class="r25-subject-focus">Plot Root Locus, Bode & Nyquist diagrams, PID tuning, and state-space step responses.</p>
+          <div class="r25-tool-chips">
+            <a href="https://octave-online.net/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧮 Octave Online</a>
+            <a href="https://www.scilab.org/download" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">➗ Scilab + Xcos</a>
+            <a href="https://ctms.engin.umich.edu/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🎛️ UMich Control</a>
+            <a href="https://www.youtube.com/@BrianBDouglas" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📈 Brian Douglas</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y2">
+          <span class="r25-code-badge">II-II · EC402PC</span>
+          <h3 class="r25-subject-title">Electromagnetic Fields & Transmission Lines</h3>
+          <p class="r25-subject-focus">Explore 3D EM waves, Maxwell fields, VSWR, impedance matching, and Smith Charts.</p>
+          <div class="r25-tool-chips">
+            <a href="https://www.emfieldsandwaves.com/lab/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">⚡ EM Fields Lab</a>
+            <a href="https://quicksmith.online/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🎯 QuickSmith</a>
+            <a href="https://emanim.szialab.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🌈 EMANIM</a>
+            <a href="https://www.falstad.com/ripple/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🌊 Ripple Tank</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y2">
+          <span class="r25-code-badge">II-II · EC403PC</span>
+          <h3 class="r25-subject-title">Analog & Digital Communications</h3>
+          <p class="r25-subject-focus">Simulate AM/FM, PCM, ASK/FSK/QPSK modulation, constellation diagrams, and BER curves.</p>
+          <div class="r25-tool-chips">
+            <a href="https://www.gnuradio.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📻 GNU Radio</a>
+            <a href="https://dspexplorer.netlify.app/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📡 DSP Explorer</a>
+            <a href="https://new.vlab.co.in/electronics-and-communications" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🔬 Virtual Labs IIT</a>
+            <a href="https://www.mathworks.com/products/simulink.html" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧱 Simulink</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y2">
+          <span class="r25-code-badge">II-II · EC404PC</span>
+          <h3 class="r25-subject-title">Microprocessors & Microcontrollers (8051 / ARM)</h3>
+          <p class="r25-subject-focus">Write and step-debug 8051/ARM assembly, timers, interrupts, and GPIO interfacing.</p>
+          <div class="r25-tool-chips">
+            <a href="https://www.keil.com/download/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">💻 Keil µVision</a>
+            <a href="https://ecrionix.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🖥️ EcrioniX 8051</a>
+            <a href="https://www.st.com/en/development-tools/stm32cubeide.html" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧊 STM32CubeIDE</a>
+            <a href="https://wokwi.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">⚡ Wokwi</a>
+          </div>
+        </div>
+
+        <!-- 3rd Year -->
+        <div class="r25-subject-card reveal" data-r25-card-year="y3">
+          <span class="r25-code-badge">III-I · EC501PC</span>
+          <h3 class="r25-subject-title">Digital Signal Processing (DSP)</h3>
+          <p class="r25-subject-focus">Design IIR/FIR digital filters, inspect Z-plane poles/zeros, and run FFT spectrum analysis.</p>
+          <div class="r25-tool-chips">
+            <a href="https://www.falstad.com/dfilter/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🎚️ Falstad Filter</a>
+            <a href="https://www.falstad.com/fft/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📊 Falstad FFT</a>
+            <a href="https://www.ti.com/tool/CCSTUDIO" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🎛️ TI CCS</a>
+            <a href="https://dspexplorer.netlify.app/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📡 DSP Explorer</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y3">
+          <span class="r25-code-badge">III-I · EC503PC</span>
+          <h3 class="r25-subject-title">CMOS VLSI Design & Verilog HDL</h3>
+          <p class="r25-subject-focus">Practice Verilog FSMs, run RTL testbenches, synthesize FPGAs, and draw CMOS layouts.</p>
+          <div class="r25-tool-chips">
+            <a href="https://hdlbits.01xz.net/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧩 HDLBits</a>
+            <a href="https://www.edaplayground.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧪 EDA Playground</a>
+            <a href="https://www.xilinx.com/support/download.html" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">👾 Vivado</a>
+            <a href="http://opencircuitdesign.com/magic/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🎨 Magic VLSI</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y3">
+          <span class="r25-code-badge">III-I · EC502PC</span>
+          <h3 class="r25-subject-title">IoT Architectures, Embedded & PCB Design</h3>
+          <p class="r25-subject-focus">Simulate ESP32/Wi-Fi/MQTT IoT nodes and route custom 2-layer/4-layer PCBs.</p>
+          <div class="r25-tool-chips">
+            <a href="https://wokwi.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">⚡ Wokwi ESP32</a>
+            <a href="https://www.tinkercad.com/circuits" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🧱 Tinkercad</a>
+            <a href="https://www.kicad.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🟢 KiCad PCB</a>
+            <a href="https://easyeda.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🎚️ EasyEDA</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y3">
+          <span class="r25-code-badge">III-II · EC601PC & EC602PC</span>
+          <h3 class="r25-subject-title">Antennas, Wave Propagation & Wireless Comm</h3>
+          <p class="r25-subject-focus">Model dipole/Yagi 3D radiation patterns, SWR, antenna arrays, and 5G/LTE link physics.</p>
+          <div class="r25-tool-chips">
+            <a href="https://antennasimulation.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📡 AntennaSim NEC-2</a>
+            <a href="https://phet.colorado.edu/en/simulations/radio-waves" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📻 PhET Radio Waves</a>
+            <a href="https://www.sharetechnote.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📶 ShareTechnote</a>
+            <a href="https://www.gnuradio.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📻 GNU Radio</a>
+          </div>
+        </div>
+
+        <!-- 4th Year -->
+        <div class="r25-subject-card reveal" data-r25-card-year="y4">
+          <span class="r25-code-badge">IV-I & IV-II · Electives & Major Project</span>
+          <h3 class="r25-subject-title">Robotics, Embedded Linux & Edge AI</h3>
+          <p class="r25-subject-focus">Build ROS 2 autonomous stacks, 3D physics sandboxes, and full-system firmware tests.</p>
+          <div class="r25-tool-chips">
+            <a href="https://docs.ros.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🤖 ROS 2</a>
+            <a href="https://gazebosim.org/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🌐 Gazebo 3D</a>
+            <a href="https://renode.io/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🖥️ Renode</a>
+            <a href="https://cyberbotics.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🛞 Webots</a>
+          </div>
+        </div>
+
+        <div class="r25-subject-card reveal" data-r25-card-year="y4">
+          <span class="r25-code-badge">IV-I · Microwave & Optical Electives</span>
+          <h3 class="r25-subject-title">Microwave Devices, RF & Optical Engineering</h3>
+          <p class="r25-subject-focus">Solve S-parameters, microstrip impedance matching, and microwave/optical lab experiments.</p>
+          <div class="r25-tool-chips">
+            <a href="https://quicksmith.online/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🎯 QuickSmith</a>
+            <a href="https://www.microwaves101.com/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📡 Microwaves101</a>
+            <a href="https://qucs-s.github.io/" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">📊 Qucs-S RF</a>
+            <a href="https://new.vlab.co.in/electronics-and-communications" target="_blank" rel="noopener noreferrer" class="r25-tool-chip">🔬 Virtual Labs IIT</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Filter & Search Section -->
   <section class="section">
     <div class="container">
@@ -601,6 +857,18 @@
             </div>
             <a href="https://renode.io/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Get Renode</a>
           </div>
+
+          <!-- EcrioniX 8051 Online -->
+          <div class="software-card reveal" data-category="embedded" data-searchable="EcrioniX 8051 Microcontroller Simulator Online Assembly GPIO Timers Interrupts">
+            <div class="software-icon icon-micro">📟</div>
+            <h3 class="software-title">EcrioniX 8051 Simulator</h3>
+            <p class="software-desc">Browser-based 8051 assembly emulator with live registers, RAM, timers, interrupts, and virtual LEDs.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Online</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://ecrionix.org/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Launch 8051 Sim</a>
+          </div>
         </div>
 
         <!-- Category 5: Scientific Computing, DSP & Electromagnetics -->
@@ -640,6 +908,18 @@
               <span class="tag">Windows / Mac / Linux</span>
             </div>
             <a href="https://octave.org/download" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Free Download</a>
+          </div>
+
+          <!-- Octave Online -->
+          <div class="software-card reveal" data-category="math" data-searchable="Octave Online browser MATLAB Bode Root Locus signals systems control scripts">
+            <div class="software-icon icon-matlab">🧮</div>
+            <h3 class="software-title">Octave Online</h3>
+            <p class="software-desc">Zero-install cloud MATLAB/Octave runner for Signals & Systems, Control Systems, and DSP plots.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">Free / Browser</span>
+              <span class="tag">Cloud Runner</span>
+            </div>
+            <a href="https://octave-online.net/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Run in Browser</a>
           </div>
 
           <!-- Scilab -->
@@ -796,6 +1076,30 @@
               <span class="tag">Browser-Based</span>
             </div>
             <a href="https://phet.colorado.edu/en/simulations/radio-waves" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Open Simulation</a>
+          </div>
+
+          <!-- QuickSmith -->
+          <div class="software-card reveal" data-category="math" data-searchable="QuickSmith Smith Chart RF impedance matching transmission lines VSWR microwave EMTL">
+            <div class="software-icon icon-dsp">🎯</div>
+            <h3 class="software-title">QuickSmith (Smith Chart)</h3>
+            <p class="software-desc">Interactive browser Smith Chart for transmission lines, VSWR, Q-factor, and RF impedance matching.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Online</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://quicksmith.online/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Open Smith Chart</a>
+          </div>
+
+          <!-- AntennaSim NEC-2 -->
+          <div class="software-card reveal" data-category="math" data-searchable="AntennaSim NEC-2 3D antenna radiation pattern dipole Yagi SWR impedance wave propagation">
+            <div class="software-icon icon-dsp">📡</div>
+            <h3 class="software-title">AntennaSim (NEC-2 3D)</h3>
+            <p class="software-desc">Browser-based WebAssembly NEC-2 simulator to plot 3D antenna radiation patterns, SWR, and impedance.</p>
+            <div class="software-tags">
+              <span class="tag tag-free">100% Free / Online</span>
+              <span class="tag">Browser-Based</span>
+            </div>
+            <a href="https://antennasimulation.com/" target="_blank" rel="noopener noreferrer" class="btn btn-download btn-sm">Simulate Antennas</a>
           </div>
         </div>
 
